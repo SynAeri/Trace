@@ -2,8 +2,8 @@
   <img src="assets/banner.svg" alt="Cervantes" width="100%">
 </p>
 
-<h1 align="center">Cervantes</h1>
-<p align="center"><strong>AI-Powered Narrative Formative Assessment</strong></p>
+<h1 align="center">Trace</h1>
+<p align="center"><strong>AI-Powered Narrative Preparation</strong></p>
 
 <p align="center">
   <a href="https://cervantes-teacher--cervantes-caebc.asia-southeast1.hosted.app"><img src="https://img.shields.io/badge/Live_Demo-Teacher_Dashboard-C85A32?style=for-the-badge&labelColor=1E1C18&logo=firebase&logoColor=fff" alt="Teacher Demo"/></a>

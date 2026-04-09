@@ -56,54 +56,62 @@
     <line x1="0" y1="560" x2="1280" y2="562"/>
   </g>
 
-  <!-- Top accent -->
-  <rect x="0" y="0" width="1280" height="3" fill="#C85A32"/>
+  <!-- Top accent - pale crimson red -->
+  <rect x="0" y="0" width="1280" height="3" fill="#C2453E"/>
 
-  <!-- === CERV — right-aligned to leave gap for windmill === -->
-  <text x="310" y="348" fill="#1E1C18" style="font-family: 'Georgia', 'Times New Roman', serif; font-size: 80px; font-weight: 400; letter-spacing: 14px;">CERV</text>
-
-  <!-- === WINDMILL as A — larger than text, centred in gap === -->
-  <!-- Slanted shadow on the windmill body -->
-  <g transform="translate(628, 295)" opacity="0.08">
-    <g transform="skewX(-10) translate(8, 6)">
-      <path d="M-22 72 L-15 -4 Q0 -16 15 -4 L22 72 Z" fill="#1E1C18"/>
-      <path d="M-18 -1 L0 -24 L18 -1 Z" fill="#1E1C18"/>
-    </g>
+  <!-- === Red thread flowing through the composition === -->
+  <!-- Thread enters from left, weaves through the A, exits right -->
+  <g fill="none" stroke="#C2453E" stroke-width="1.8" opacity="0.35">
+    <!-- Far left approach -->
+    <path d="M120,310 C200,305 280,320 360,308"/>
+    <!-- Thread through the title area -->
+    <path d="M360,308 C420,295 480,315 530,280"/>
+    <!-- Thread loops through A crossbar area -->
+    <path d="M530,280 C560,260 590,340 620,330 C650,320 660,290 680,300"/>
+    <!-- Thread exits right -->
+    <path d="M680,300 C760,315 860,295 960,310 C1060,325 1120,305 1180,312"/>
+  </g>
+  
+  <!-- Subtle thread shadow -->
+  <g fill="none" stroke="#1E1C18" stroke-width="1.8" opacity="0.04">
+    <path d="M120,312 C200,307 280,322 360,310"/>
+    <path d="M360,310 C420,297 480,317 530,282"/>
+    <path d="M530,282 C560,262 590,342 620,332 C650,322 660,292 680,302"/>
+    <path d="M680,302 C760,317 860,297 960,312 C1060,327 1120,307 1180,314"/>
   </g>
 
-  <!-- Windmill -->
-  <g transform="translate(628, 295)">
-    <!-- Tower - A shape, no crossbar -->
-    <path d="M-22 72 L-15 -4 Q0 -16 15 -4 L22 72 Z" fill="#D6CEBF"/>
-    <!-- Roof - pale -->
-    <path d="M-18 -1 L0 -24 L18 -1 Z" fill="#D4A88A"/>
-    <!-- Blades - same dark colour as CERVANTES text -->
-    <g transform="translate(0, -10) rotate(18)">
-      <line x1="0" y1="-72" x2="0" y2="72" stroke="#1E1C18" stroke-width="2.8" fill="none"/>
-      <line x1="-72" y1="0" x2="72" y2="0" stroke="#1E1C18" stroke-width="2.8" fill="none"/>
-      <path d="M0 0 L0 -72 L-23 -63 Q-15 -35 0 0 Z" fill="#1E1C18" opacity="0.55"/>
-      <path d="M0 0 L72 0 L63 -23 Q35 -15 0 0 Z" fill="#1E1C18" opacity="0.55"/>
-      <path d="M0 0 L0 72 L23 63 Q15 35 0 0 Z" fill="#1E1C18" opacity="0.55"/>
-      <path d="M0 0 L-72 0 L-63 23 Q-35 15 0 0 Z" fill="#1E1C18" opacity="0.55"/>
-      <circle cx="0" cy="0" r="5" fill="#D4A88A"/>
-    </g>
+  <!-- Small knot / node where thread crosses the A -->
+  <circle cx="608" cy="310" r="3.5" fill="#C2453E" opacity="0.4"/>
+  <circle cx="608" cy="310" r="1.5" fill="#C2453E" opacity="0.7"/>
+
+  <!-- === TR — left portion of TRACE === -->
+  <text x="405" y="348" fill="#1E1C18" style="font-family: 'Georgia', 'Times New Roman', serif; font-size: 80px; font-weight: 400; letter-spacing: 14px;">TR</text>
+
+  <!-- === A as red thread form — stylised geometric A === -->
+  <g transform="translate(548, 270)">
+    <!-- A left stroke -->
+    <line x1="0" y1="78" x2="25" y2="0" stroke="#9B2D2A" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- A right stroke -->
+    <line x1="50" y1="78" x2="25" y2="0" stroke="#9B2D2A" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- A crossbar — the red thread itself -->
+    <path d="M10,52 C20,46 30,46 40,52" stroke="#9B2D2A" stroke-width="2" fill="none" stroke-linecap="round"/>
   </g>
 
-  <!-- === NTES — left-aligned after windmill gap === -->
-  <text x="680" y="348" fill="#1E1C18" style="font-family: 'Georgia', 'Times New Roman', serif; font-size: 80px; font-weight: 400; letter-spacing: 14px;">NTES</text>
+  <!-- === CE — right portion of TRACE === -->
+  <text x="630" y="348" fill="#1E1C18" style="font-family: 'Georgia', 'Times New Roman', serif; font-size: 80px; font-weight: 400; letter-spacing: 14px;">CE</text>
 
-  <!-- Subtitle - dreamy wheat gold -->
-  <text x="640" y="400" text-anchor="middle" fill="#C4A245" style="font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 6px;">NARRATIVE FORMATIVE ASSESSMENT</text>
+  <!-- Subtitle - Library of Ruina inspired -->
+  <text x="640" y="400" text-anchor="middle" fill="#C2453E" style="font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 15px; font-weight: 500; letter-spacing: 6px;">LEARN BY LIVING SOMEONE ELSE'S STORY</text>
 
   <!-- Separator -->
-  <line x1="550" y1="418" x2="730" y2="418" stroke="#C4A245" stroke-width="0.5" opacity="0.3"/>
+  <line x1="530" y1="418" x2="750" y2="418" stroke="#C2453E" stroke-width="0.5" opacity="0.25"/>
 
-  <!-- Tagline -->
-  <text x="640" y="444" text-anchor="middle" fill="#6B5D48" opacity="0.5" style="font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 13px; letter-spacing: 2px;">AI-driven Socratic dialogue · Visual novel assessment · Reasoning traces</text>
+  <!-- Tagline - Library of Ruina style: evocative, cryptic, poetic -->
+  <text x="640" y="444" text-anchor="middle" fill="#6B5D48" opacity="0.5" style="font-family: 'Georgia', 'Times New Roman', serif; font-size: 13px; font-style: italic; letter-spacing: 2px;">Assessment · Story · Epiphany</text>
 
   <!-- Bottom credit -->
-  <text x="640" y="595" text-anchor="middle" fill="#6B5D48" opacity="0.3" style="font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 12px; letter-spacing: 1.5px;">Team La Mancha · Cambridge EduX 2026</text>
+  <text x="640" y="595" text-anchor="middle" fill="#6B5D48" opacity="0.3" style="font-family: -apple-system, 'Helvetica Neue', sans-serif; font-size: 12px; letter-spacing: 1.5px;">USYD Coding Fest 2026</text>
 
-  <!-- Bottom accent -->
-  <rect x="0" y="637" width="1280" height="3" fill="#C85A32"/>
+  <!-- Bottom accent - matching pale crimson -->
+  <rect x="0" y="637" width="1280" height="3" fill="#C2453E"/>
 </svg>
